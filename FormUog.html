@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>
+            UOG Form
+        </title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="FormUog.css">
+        <link rel="icon" href="uinifav.jpeg" >
+         <script src="uog.js" defer></script>
+    </head>
+    <body>
+        <header >
+            <div class="top-bar">
+                <img src="logo_e.png" alt="uog logo" id="logo-img">
+              <h1 style="color:yellow; padding-top: 20px;  text-align: center;">
+                 Welcome To Uog!
+                </h1>
+            </div>
+        </header>
+        <main>
+                <button onclick="toggleDarkMode()" id="darkbtn" style="width:70px; height:70px;">
+                🌙
+            </button>
+            
+            <div id="announcementPopup" class="popup hidden">
+
+    <div class="popup-header">
+
+        <h2>📢 Important Announcement</h2>
+
+        <button id="closeBtn"
+        onclick="closeAnnouncement()">
+            ✖
+        </button>
+
+    </div>
+
+    <div class="popup-content">
+
+        <p><a>Admissions for Fall 2026 are now open. </a></p>
+      <p><a>Register for 9th Convocation.</a></p>  
+
+       <p><a> New E-Rozgar Courses Available.</a></p>  
+
+    </div>
+
+</div>
+          
+
+<h2 style="color: orange;padding-top: 20px; margin-left: 50px; text-align: center;">Sign-Up To UOG!</h2>
+            <div>
+                <section id="hero">
+                <div class="container-ann">
+                    <article class="announcement">
+
+                        <div style="display: flex; gap:20px;">
+                            <img src="speaker.png" alt="speaker" id="speaker"><h1 style="color:whitesmoke; "> Important Announcement</h1> <img src="cross.jpeg" id="cross"></div>
+                
+                  
+                <div id="an1">
+                <a href="#" style="color:whitesmoke;text-decoration:none;">E-Rozgar Courses</a>
+                </div>
+                <div id="an2">
+                      <a href="#" style="color:whitesmoke;text-decoration:none;">Job Opportunities</a>
+                </div>
+                <div id="an3">
+                  <a href="#" style="color:whitesmoke;text-decoration:none;" >Register for 9th Convocation</a>
+                </div>
+              
+                    </article>
+                </div>
+            </section>
+                           <h3 style="color: rgb(15, 12, 66); text-align: center;">Personal Information</h3>
+                           <form autocomplete="on" class="forms">
+                <p>
+                     F Name : <input type="text" name="" required placeholder="Enter Your First Name">
+                     </p>
+                    <p>
+                    L Name : <input type="text" name=""  required placeholder="Enter your Last Name">
+                    </p>   
+                   <p>
+                    Male: <input type="radio" required name="gender">
+                   </p>
+                   <p>
+                    Female : <input type="radio" required name="gender">
+                   </p>
+                  <p>
+                    Age : <input type="date" required  placeholder="Enter your Date dd/mm/yy">
+                  </p>
+                   <p>
+                    Address : <input type="text" required name="" placeholder="Enter your Address">
+
+                   </p>
+                   <p> 
+                    Postal Code : <input type="number" required name="" placeholder="Enter your postal code">
+                   </p>
+                   <p>
+                    Country : 
+                          <select>
+                            <option selected> Pakistan
+                            </option>
+                            <option>Asia</option>
+                            <option>American
+                            </option>
+                            <option>Middle East</option>
+                          </select>
+
+                   </p>
+                    <p>
+                        Province:
+                        <select>
+                            <option> 
+                                Punjab
+                            </option>
+                            <option> 
+                                Sindth
+                            </option>
+                            <option>
+                                KPK
+                            </option>
+                            <option>
+                                Gilgit
+                            </option>
+                            <option>
+                                Balochistan
+                            </option>
+                        </select>
+                    </p>
+                       <h3 style="color: rgb(15, 12, 66); text-align: center;">Qualification</h3>
+                   <p>
+                    Qualification:
+                    <select>
+                        <option selected> FSc</option>
+                        <option>Metric</option>
+                        <option>Diploma</option>
+                        <option>Bachelors</option>
+                        <option>Masters</option>
+                        <option>Ph.D</option>
+                    </select>
+                   </p>
+                              <h3 style="color: rgb(15, 12, 66); text-align: center;">Contact Details</h3>
+
+                 <p >
+                    Email : <input type="email" required placeholder="email@gmail.com">
+                 </p>
+                 <p>
+                    Password : <input type="password" required placeholder="use strong password">
+                 </p>
+                 <p>
+                    Remember Password: <input type="checkbox" >
+                 </p>
+                 <p>
+                    Phone Number : <input type="number" required placeholder=" +92-*********">
+                 </p>
+                 <p> <a href="uog.html">
+                     <input type="submit" value="Sign-Up" style="margin-left: 150px;">
+                 </a>
+                   
+                 </p>
+                 </form>
+            </div>
+        <footer>
+            <div class="top-bar">
+                <p >
+                    Copyright © 2016 University of Gujrat.
+                </p>
+            </div>
+        </footer>
+        </main>
+    </body>
+</html>

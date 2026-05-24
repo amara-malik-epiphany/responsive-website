@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>
+            University of Gujrat 
+        </title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="uog.css">
+        <script src="uog.js" defer></script>
+         <link rel="icon" href="uinifav.jpeg" >
+    </head>
+
+
+    <body>
+    
+            <header>
+
+       
+ <div class="container" >
+    <div >
+          <nav class="topBar">
+            <button onclick="toggleDarkMode()" id="darkbtn">
+                🌙
+            </button>
+            <ul  class="no-bullets-list">
+                 <li> <a href="#">Home</a></li>
+                 <li> <a href="#">Login</a></li>
+                  <li> <a href="#">Campus</a></li>
+                   <li> <a href="TimeTable.html">SE Schedule</a></li>
+                    <li> <a href="#">UOG CMS</a></li>
+                     <li> <a href="#">Phone Diretcory</a></li>
+            </ul>
+          </nav>
+          </div>
+          
+          
+
+          <div class="logo">
+            <a href="#hero">
+              <img src="logo_e.png" alt="UOG-logo" id="logo">
+              </a>
+          </div>
+           <div class="lowerBar">
+             <nav>
+                <input type="text" id="searchBox" onkeyup="searchAnnouncements()" placeholder="Search...">
+                <ul class="no-bullets-list">
+                
+                    <li > <a href="#" style="color:white;">The University </a></li>
+                    <li> <a href="#" style="color:white;">Admission</a></li>
+                    <li> <a href="cv.html" style="color:white;">CV</a></li>
+                    <li> <a href="#" style="color:white;">Examination</a></li>
+                    <li> <a href="#" style="color:white;">Life at UOG</a></li>
+                </ul>
+             </nav>
+           </div>
+        </div>
+
+<div class=" container-bar"></div>
+ </header>
+
+
+          <main>
+            <div class="hero"> 
+                  <img src="uogBig.jpg" alt="UOG" id="hero-img">
+                  <div id="hero-overlay">
+                     <section id="container2">
+                    <h1 style="color:white; padding-left: 100px; padding-top: 5px;font-size: 50px;">Join the <span style="color:yellow">Journey!</span></h1>
+                           <p style="color:white;padding-left: 12px;font-size: 17px;">
+                                To contribute for the development of knowledge economy, human capital and vibrant communities through quality teaching and research innovations.
+                           </p>
+                           <p style="padding-left:120px; font-size:20px; color: aliceblue;">
+                            STEP TOWARD BECOMING A PROFESSIONAL
+                           </p>
+                           <a href="FormUog.html">
+                            <button id="btn1"> Form  </button>
+                           </a>
+                           
+                  </section>
+                  </div>
+                 
+            </div>
+
+    <div class="announcementPopup">
+
+    <div class="popup-header">
+
+        <h2>📢 Important Announcement</h2>
+
+        <button id="closeBtn"
+        onclick="closeAnnouncement()">
+            ✖
+        </button>
+
+    </div>
+
+    <div class="popup-content">
+
+        <p><a>Admissions for Fall 2026 are now open. </a></p>
+      <p><a>Register for 9th Convocation.</a></p>  
+
+       <p><a> New E-Rozgar Courses Available.</a></p>  
+
+    </div>
+
+</div>
+           
+
+          
+            
+            <div class="container3-bar">
+                <div id="box1">
+                     <img src="uni2.png" alt="building" class="box-img">
+                  <p style="color: aliceblue; font-size: 30px; font-weight: bold; font-family: Arial, Helvetica, sans-serif; margin-left: 6px;">
+                    Admissions
+                </p>
+                </div>
+                <div id="box2">
+                     <img src="community.png" alt="ppl" class="box-img">
+                    <p style="color: aliceblue; font-size: 30px; font-weight: bold; font-family: Arial, Helvetica, sans-serif; margin-left: 6px;">
+                        Department and Faculities
+                    </p>
+                </div>
+                <div id="box3">
+                     <img src="rsrch.png" alt="ppr" class="box-img">
+                  <p style="color: aliceblue; font-size: 30px; font-weight: bold; font-family: Arial, Helvetica, sans-serif; margin-left: 6px;">
+                    Research
+                </p>
+                </div>
+               <div id="box4">
+                 <img src="exam.png" alt="exam" class="box-img">
+                    <p style="color: aliceblue; font-size: 30px; font-weight: bold; font-family: Arial, Helvetica, sans-serif; margin-left: 6px;">
+   
+                        Examination
+                    </p>
+                </div>
+               <div id="box5">
+                 <img src="challan.png" alt="challan" class="box-img">
+                 <p style="color: aliceblue; font-size: 30px; font-weight: bold; font-family: Arial, Helvetica, sans-serif; margin-left: 6px;">
+                    Miscellaneous Challan
+                </p>
+                </div>
+            </div>
+          
+            <div class="announcments">
+              <h1 id="announcment">
+            ANNOUCEMNETS
+          </h1>
+          <button id="btn2"> 
+            View All
+          </button>
+            </div>
+            <div class="container4" >
+                <button class="btn" id="btn00">
+                   April 16th
+                </button>
+                <a href="#" style="text-decoration: none; color: black; font-size: 22px; font-family: sans-serif;">
+                    Academic Posts @uog University of Gujrat-<span style="font-weight: bold;">Job Opportunities</span>
+                </a>
+            </div>
+            <div class="container4" >
+                <button class="btn">
+                     March 21st
+                </button>
+                <a href="#" style="text-decoration: none; color: black; font-size: 22px; font-family: sans-serif;">
+                    Prime Minister Laptop Scheme-<span style="font-weight: bold;">News</span>
+                </a>
+            </div>
+            <div class="container4" >
+                <button class="btn" id="btn0">
+                 May 5th
+                </button>
+                <a href="#" style="text-decoration: none; color: black; font-size: 22px; font-family: sans-serif;">
+                    Final Seniority List Senior Professors-<span style="font-weight: bold;">List</span>      
+                   </a>
+            </div>
+          
+            <div id="conatiner5">
+                <img src="vc.png" alt="vc-msg" height="400px" width="1365px">
+
+                 <button class="btn7">
+                    Read More
+                 </button>
+            </div>
+
+            <div  class="pprs-container">
+                  <h2 style="font-family: sans-serif; align-items: center; font-size: 30px; ">
+                    CALL FOR PAPERS
+                  </h2>
+                  <p style="font-family: sans-serif; font-size: 17px; color: rgb(19, 13, 56); padding-left: 5px; align-items: center; ">
+                    The Pakistan Journal of Languages and Translation Studies (PJLTS) is a biannual blind peer reviewed publication of University of Gujrat.<br>
+                    The Hayatian Journal of Linguistics and Literature (HJLL) is a double-blind peer-reviewed journal published annually whereas The Pakistan Journal of Social Issues (PJSI)<br> is double blind reviewed multidisciplinary annual publication of University of Gujrat.
+                  </p>
+                     <div id="ppr">
+                        <img src="ppr1.jpg " alt="ppr1" >
+                        <img src="ppr2.jpg "  alt="ppr2">
+                        <img src="ppr3.jpg" alt="ppr3">
+                     </div>
+            </div>
+
+    <div id="event-conatiner"> 
+
+         <h1 style="font-family: sans-serif;"> 
+          <span style="color: orange;">OUR UNIVERSITY</span>   AT GLANCE
+         </h1>
+
+
+    <div style="align-items: center; display: flex; font-weight: bold; gap: 30px; margin-left: 120px; font-size: 20px;">
+    <div > 
+        <p> 16179<br>Students
+    </p>
+    </div>
+    <div> 
+        <p> 120<br>Degree Programs
+    </p>
+    </div>
+    <div> 
+        <p> 33<br>Departments
+    </p>
+    </div>
+    <div> 
+        <p> 649<br>Faculty Members
+    </p>
+    </div>
+    <div> 
+        <p> 1802<br>Financial Assistance
+    </p>
+    </div>
+    <div> 
+        <p> 34<br>Clubs & socities
+    </p>
+    </div>
+    </div>
+    </div>
+
+    <h1 style="color: orange; font-family: sans-serif;margin-left: 70px; margin-top: 100px;">Events</h1>
+
+    <div class="conatiner-00">
+    <div class="box-01">
+     <section>
+        <p>
+            Sports Gala 2026
+        </p>
+     </section>   
+
+        <button class="btn01">
+                Learn More
+        </button>
+    </div>
+    <div>
+
+    </div>
+    
+    <div class="box-01">
+     <section>
+        <p style="font-size: 16px;">
+            Workshop with Vice Chancellor 2026
+        </p>     </section>   
+        <button class="btn01" >
+                Learn More
+        </button>
+    </div>
+   
+ </div>
+    
+<div class="container01">
+    <h1>
+        <span style="color:whitesmoke;">
+             Brain, Passion, and Purpose <br>
+        </span>
+        <span style="color: blue;">
+            Get to Know our Faculty
+        </span></h1>
+
+        <button class="btn7" style="background-color: rgb(99, 99, 190); margin-left: 500px; margin-bottom: 20px;" >
+                      Click Here 
+        </button>
+</div>
+        <div class="pprs-container" style="background-color: #073D59;">
+           <div class="cnt1">
+             <div class="b1">
+                        <p>
+                            Research
+                        </p>
+             </div>
+             <div class="b1">
+                        <p>
+                            Challan
+                        </p>
+             </div>
+             <div class="b1">
+                        <p>
+                            Facilities
+                        </p>
+             </div><div class="b1">
+                        <p>
+                            Scholorships
+                        </p>
+             </div>
+             <div class="b1" >
+                        <p>
+                            Research <br> Articles
+                        </p>
+             </div>
+             <div class="b1">
+                        <p>
+                            E-services
+                        </p>
+             </div>
+             <div class="b1">
+                        <p>
+                            Right to <br> Information
+                        </p>
+             </div>
+             <div class="b1">
+                        <p>
+                            Complaints
+                        </p>
+             </div>
+             <div class="b1">
+                        <p>
+                            Industrial <br> Linkeage
+                        </p>
+             </div>
+     
+               <div class="b1">
+                        <p>
+                            Hostels
+                        </p>
+             </div>
+                     <div class="b1">
+                        <p>
+                            Socities/ <br> Clubs
+                        </p>
+             </div>
+     <div class="b1">
+                        <p>
+                            Funding <br> Agencies
+                        </p>
+             </div>
+             </div>
+           </div>
+   <div class="pprs-container" style="background-color: #032332; width: 1350px; height: 450px;">
+          
+    <div class="footer-container">
+ 
+  <div class="footer-col">
+    <h3>ABOUT UOG</h3>
+    <p>The mission of UOG is to equip the youth in the areas of economy, social policy and research...</p>
+  </div>
+
+  <div class="footer-col">
+    <h3>ALL COURSES</h3>
+    <ul>
+      <li>Undergraduate Programs</li>
+      <li>Graduate Programs</li>
+      <li>Doctors Program</li>
+      <li>Sample Entry Test</li>
+    </ul>
+  </div>
+
+  <div class="footer-col">
+    <h3>QUICK LINKS</h3>
+    <ul>
+      <li>UOG Office</li>
+      <li>Events</li>
+      <li>Merit List</li>
+      <li>Research Centres</li>
+    </ul>
+  </div>
+
+  <div class="footer-col">
+    <h3>CONTACT US</h3>
+    <p>University of Gujrat Hafiz Hayat Campus<br>Jalalpur Road, Pakistan</p>
+    <p>+92 (53) 2260007</p>
+    <p>info@uog.edu.pk</p>
+  </div>
+</div>
+           </div>
+
+
+           <div id="locationBox">
+
+    <button onclick="getLocation()" id="locBtn">
+
+        Find My Distance From UOG
+
+    </button>
+
+    <p id="locationText"></p>
+
+</div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3359.769993971764!2d74.16228577468722!3d32.63894809103083!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391f03050c9a9403%3A0x547af0d30e96d8b!2sUniversity%20of%20Gujrat!5e0!3m2!1sen!2s!4v1774510633885!5m2!1sen!2s" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            
+
+        <footer>
+            <div>
+                <p style="color: azure; margin-left: 10px;padding-top: 30px; margin-left: 30px;">
+                    Copyright © 2016 University of Gujrat. 
+                </p>
+                
+            </div>
+
+            <div>
+                 <nav>
+            <ul  class="no-bullets-list1" style="color: aliceblue;">
+                 <li> <a href="#">Email</a></li>
+                 <li> <a href="#">Feedback</a></li>
+                  <li> <a href="#">Disclaimer</a></li>
+                   <li> <a href="#">Downloads</a></li>
+                   
+            </ul>
+          </nav>
+                
+            </div>
+        </footer>
+</main>
+
+    </body>
+</html>

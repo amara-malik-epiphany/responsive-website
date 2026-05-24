@@ -1,0 +1,261 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+@media screen and (max-width: 600px) {
+
+    .container,
+    .container3-bar,
+    footer {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #hero-img {
+        width: 100%;
+        height: auto;
+    }
+
+    #hero-overlay {
+        width: 90%;
+        left: 5%;
+        top: 20px;
+    }
+
+    .container3-bar {
+        flex-wrap: wrap;
+    }
+
+    .box-img {
+        margin: auto;
+    }
+}
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+
+    .container3-bar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #hero-overlay {
+        width: 70%;
+    }
+
+    .footer-container {
+        flex-wrap: wrap;
+    }
+}
+@media screen and (min-width: 1025px) {
+
+    body {
+        max-width: 1400px;
+        margin: auto;
+    }
+}
+.top-bar {
+    width: 100%;
+    max-width: 1350px;
+    background-color: #0b0c41;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 10px 20px;
+    margin: auto;z
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+#logo-img {
+    padding-top:11px;
+  padding-left: 2px;
+  width:200px;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .container,
+.dark-mode footer {
+    background-color: #1e1e1e;
+}
+.top-bar h1 {
+    color: yellow;
+    margin-left: 300px;
+    
+}
+
+main h2 {
+    color: orange;
+    text-align: center;
+    
+}
+
+.container-ann{
+    width: 350px;
+    height: 300px;
+    background-color: #22455B;
+
+    position: absolute;   
+    left: 450px;         
+    margin-top: 300px; 
+    margin-left: 20px;         /* gives the 300px top spacing effect */
+}
+
+#an1{
+    width:150px;
+    height: 25px;
+    background-color: purple;
+    margin-left: 8px;
+    border-radius: 5px;
+    font-size: 19px;
+      padding-left:5px;
+}
+
+
+#an2{
+    width:150px;
+    height: 25px;
+    background-color: rgb(32, 136, 41);
+    margin-left: 15px;
+    border-radius: 5px;
+    font-size: 19px;
+    justify-content: center;
+    margin-left: 60px;
+    padding-left:5px;
+    margin-top:15px;
+}
+#an3{
+    height: 25px;
+    width:240px;
+    background-color: purple;
+    margin-left: 8px;
+    border-radius: 5px;
+    font-size: 19px;
+    padding-left:5px;
+    margin-top:15px;
+    margin-left:100px;
+}
+
+#speaker{
+    margin-left:2px;
+    margin-top: 25px;
+    height: 30px;
+}
+#cross{
+      margin-left:2px;
+    margin-top: 25px;
+    height: 25px;
+}
+.popup {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 500px;
+    background-color: #063046;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    z-index: 9999;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.hidden {
+    display: none;
+}
+#cross {
+    height: 20px;
+    cursor: pointer;
+}
+#announcementbox {
+    display: flex;
+    gap: 20px;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #063046;
+    padding: 15px;
+    border-radius: 10px;
+    z-index: 1000;
+    color: white;
+    align-items: center;
+}
+.forms {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: rgb(235, 144, 25);
+    color: #0b0c41;
+    font-family: sans-serif;
+    margin: 0 auto 50px auto;
+    padding: 30px;
+    width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    font-weight: bold;
+    position: relative; 
+}
+
+.forms h3 {
+    margin-bottom: 10px;
+}
+
+.forms p {
+    margin: 8px 0;
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+}
+
+.forms input[type="text"],
+.forms input[type="email"],
+.forms input[type="password"],
+.forms input[type="number"],
+.forms input[type="date"],
+.forms select {
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.forms input[type="radio"],
+.forms input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.forms input[type="submit"] {
+    padding: 10px;
+    background-color: #0b0c41;
+    color: yellow;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+   
+}
+
+.forms input[type="submit"]:hover {
+    background-color: #06062a;
+}
+
+footer .top-bar {
+    justify-content: center;
+    padding: 15px 0;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+    text-align: center;
+    align-items: center;
+    color: aliceblue;
+}
